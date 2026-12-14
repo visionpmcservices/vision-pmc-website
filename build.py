@@ -388,12 +388,12 @@ def services():
 # ---------------------------------------------------------------- ABOUT
 CAREER = [
     ("Senior Projects Director", "2024 – 2026", "Post-contract delivery of six high-rise residential towers in Dubai, including the Sky Hills towers."),
-    ("Senior Projects Director", "2022 – 2024", "Mr. C Downtown, a 70+ floor luxury residential tower, and a hospitality building in Jumeirah."),
+    ("Senior Projects Director", "2022 – 2024", "Mr. C Downtown tower (70 floors) and the Jumeirah Garden Home hospitality building."),
     ("Projects Director", "2018 – 2022", "Supervision of 970 precast and cast-in-situ villas at DAMAC Hills 2."),
-    ("Head of Projects", "2017 – 2018", "Residential buildings in Al Furjan and buildings in Dubai Healthcare City."),
-    ("Projects Director", "2015 – 2017", "Marina 106 tower and a hotel building in Dubai."),
-    ("Projects Director", "2009 – 2015", "A 54-storey residential tower at JBR and a 25-storey hotel building."),
-    ("Senior Projects Manager", "2003 – 2008", "Three high-rise towers in JLT (34 to 39 floors) and a residential palace complex."),
+    ("Head of Projects", "2017 – 2018", "Al Furjan residential buildings and Healthcare City buildings."),
+    ("Projects Director", "2015 – 2017", "Marina 106 tower and the Time Royal Hotel building."),
+    ("Projects Director", "2009 – 2015", "Al Bateen JBR 54-storey residential tower and the 25-storey Hilton hotel building."),
+    ("Senior Projects Manager", "2003 – 2008", "Three high-rise towers in JLT (34 to 39 floors) and the Al Naser Palace residential complex."),
     ("Projects Manager", "1994 – 2003", "Residential, institutional and villa projects in Abu Dhabi."),
 ]
 
