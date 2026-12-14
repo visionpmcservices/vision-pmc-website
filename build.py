@@ -387,14 +387,14 @@ def services():
 
 # ---------------------------------------------------------------- ABOUT
 CAREER = [
-    ("Senior Projects Director", "HRE Development, Dubai", "2024 – 2026", "Post-contract delivery of six residential towers, including Sky Hills and Astra Towers."),
-    ("Projects Director", "ALTA Development, Dubai", "2022 – 2024", "Mr. C Downtown tower (70 floors) and Jumeirah Garden Home hospitality building."),
-    ("Projects Director (Head of Section)", "ACE International Consulting Engineers, Dubai", "2018 – 2022", "Supervision of 970 precast and cast-in-situ villas at DAMAC Hills 2."),
-    ("Head of Projects", "AZIZI Development, Dubai", "2017 – 2018", "Al Furjan residential buildings and Healthcare City buildings."),
-    ("Projects Director", "GGICO Development, Dubai", "2015 – 2017", "Marina 106 tower and the Time Royal Hotel building."),
-    ("Projects Director", "National Engineering Bureau, Dubai", "2009 – 2015", "Al Bateen JBR 54-storey residential tower and 25-storey Hilton hotel building."),
-    ("Senior Projects Manager", "Dar Consult, Dubai", "2003 – 2008", "Three high-rise towers in JLT (34 to 39 floors) and Al Naser Palace residential complex."),
-    ("Projects Manager", "Helal &amp; Partners, Abu Dhabi", "1994 – 2003", "Residential, institutional and villa projects in Abu Dhabi."),
+    ("Senior Projects Director", "2024 – 2026", "Post-contract delivery of six high-rise residential towers in Dubai, including the Sky Hills towers."),
+    ("Senior Projects Director", "2022 – 2024", "Mr. C Downtown, a 70+ floor luxury residential tower, and a hospitality building in Jumeirah."),
+    ("Projects Director", "2018 – 2022", "Supervision of 970 precast and cast-in-situ villas at DAMAC Hills 2."),
+    ("Head of Projects", "2017 – 2018", "Residential buildings in Al Furjan and buildings in Dubai Healthcare City."),
+    ("Projects Director", "2015 – 2017", "Marina 106 tower and a hotel building in Dubai."),
+    ("Projects Director", "2009 – 2015", "A 54-storey residential tower at JBR and a 25-storey hotel building."),
+    ("Senior Projects Manager", "2003 – 2008", "Three high-rise towers in JLT (34 to 39 floors) and a residential palace complex."),
+    ("Projects Manager", "1994 – 2003", "Residential, institutional and villa projects in Abu Dhabi."),
 ]
 
 TRACK = [
@@ -410,7 +410,7 @@ TRACK = [
 ]
 
 def about():
-    career = ''.join(f'<div><em>{y}</em><b>{r} · {c}</b><p>{d}</p></div>' for r, c, y, d in CAREER)
+    career = ''.join(f'<div><em>{y}</em><b>{r}</b><p>{d}</p></div>' for r, y, d in CAREER)
     track = ''.join(f'<div class="reveal"><b>{t}</b><span>{d}</span></div>' for t, d in TRACK)
     return head("About | Vision Projects Management, Dubai",
                 "Vision Projects Management Consultancy is a Dubai-based PMC firm founded by Eng. Moutaz Darra, a projects director with over 30 years of UAE construction experience.",
@@ -451,8 +451,8 @@ def about():
       <p class="lead">A civil engineer and project director with more than 30 years of experience delivering high-rise, hospitality, residential and mixed-use developments across Dubai and Abu Dhabi.</p>
       <p>Moutaz has led projects for some of the UAE's best-known developers and consultants, with expertise in FIDIC contract administration, design coordination, value engineering, authority approvals and leading multidisciplinary teams through the full project lifecycle.</p>
       <ul class="ticks">
-        <li>MSc Civil Engineering &amp; Construction, Moscow State University of Civil Engineering</li>
-        <li>Project Management Professional (PMP)</li>
+        <li>Master of Science in Civil Engineering &amp; Construction</li>
+        <li>Project Management Professional courses</li>
         <li>Member of the Society of Engineers UAE since 1995</li>
         <li>Primavera P6 and Microsoft Project</li>
         <li>English and Arabic</li>
