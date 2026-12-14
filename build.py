@@ -30,7 +30,7 @@ P = {
     "towers": "1565008447742-97f6f38c985c",       # tall buildings, cloudy sky
     "marina": "1580674684081-7617fbf3d745",       # high rises near water
     "measure": "1694521787193-9293daeddbaa",      # workers measuring block wall
-    "review": "1716037991590-c975184b37df",       # engineer in hard hat reviewing drawings
+    "review": "1608303588026-884930af2559",       # people reviewing blueprints on a desk (chosen by Moutaz)
     "blueprint": "1721244654394-36a7bc2da288",    # architectural blueprint
     "dusk": "1551711974-faf378be34b2",            # crane at sunset
     "highrise": "1531431057391-da7a1aabd412",     # aerial white high-rise
@@ -438,7 +438,7 @@ def about():
         <li>Licensed by Meydan Free Zone, Dubai</li>
       </ul>
     </div>
-    <div class="img" style="background-image:url('{img(P['review'],1200)}')" role="img" aria-label="Engineer reviewing drawings on site"></div>
+    <div class="img" style="background-image:url('{img(P['review'],1200)}')" role="img" aria-label="Team reviewing architectural drawings"></div>
   </div>
 </section>
 
